@@ -131,3 +131,19 @@ bounds sont fiables.
   `app/build/outputs/mapping/release/mapping.txt` avec chaque release.
 - Incrémenter `versionCode` à chaque livraison. Signatures debug ≠ release : installer une
   release sur un appareil qui a la debug exige une désinstallation (données perdues).
+
+## Licence
+
+- Le dépôt est distribué sous **GNU AGPL-3.0 « seulement »** (`AGPL-3.0-only`), avec une licence
+  commerciale sur demande (voir `LICENSING.md`). `LICENSE` est le texte officiel : ne jamais le
+  modifier.
+- Tout nouveau fichier source porte ses deux en-têtes SPDX en première ligne, avec la syntaxe du
+  langage : `SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>` puis
+  `SPDX-License-Identifier: AGPL-3.0-only`. Un XML les place juste après `<?xml … ?>`, un HTML
+  après `<!doctype html>`, un script après son éventuel shebang ; JSON, lockfiles, binaires et
+  fichiers générés n'en reçoivent pas. Les autres langages suivent leur syntaxe (`#`, `/* */`, `-- `).
+- Une dépendance ajoutée doit rester compatible (Apache-2.0, MIT, BSD) : une licence copyleft
+  incompatible (GPL-2.0-only, CC BY-NC…) rendrait la double licence impossible.
+- Une contribution extérieure exige la signature DCO (`git commit -s`, voir `CONTRIBUTING.md`) :
+  elle rend le code relicenciable sous l'une ou l'autre des deux licences.
+- Le code d'un tiers (fork, extrait, bibliothèque) n'est jamais relicencié.
