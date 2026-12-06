@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 package com.obd2.jeancyril.obd
 
 private fun u(b: IntArray, i: Int): Int = if (i < b.size) b[i] and 0xFF else 0

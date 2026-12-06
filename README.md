@@ -50,3 +50,18 @@ L'APK de release est nommé `ODB2-<version>-release-<date>.apk` et signé avec l
   explication générique.
 - L'application lit les PID OBD-II normalisés ; les codes constructeur avancés nécessitant un
   protocole propriétaire ne sont pas couverts.
+
+## Licence
+
+Copyright © 2026 Jean-Cyril Poiraud.
+
+OBD2 est distribué sous **GNU Affero General Public License v3.0, et rien
+d'autre** — `AGPL-3.0-only`, pas « ou toute version ultérieure » (voir
+`LICENSE`) : usage, modification et redistribution libres, à condition de
+conserver les mentions de copyright et de mettre le code source correspondant à
+disposition — y compris quand le logiciel est proposé en service réseau. Le code
+source est ce dépôt.
+
+Un **usage commercial sans les obligations de l'AGPL** (intégration dans un
+produit fermé, service en ligne sans publication des sources) demande une
+**licence commerciale**, délivrée sur demande : voir `LICENSING.md`.

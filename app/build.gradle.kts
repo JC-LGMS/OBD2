@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Properties
@@ -7,7 +9,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
-val appVersionName = "1.2"
+val appVersionName = "1.3"
 val buildStamp = SimpleDateFormat("yyyyMMdd").format(Date())
 
 val keystoreProperties = Properties().apply {
@@ -23,7 +25,7 @@ android {
         applicationId = "com.obd2.jeancyril"
         minSdk = 26
         targetSdk = 37
-        versionCode = 3
+        versionCode = 4
         versionName = appVersionName
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

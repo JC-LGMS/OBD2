@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 package com.obd2.jeancyril.ui
 
 const val CHANGELOG_CREDITS = "Développé par Jean-Cyril Poiraud avec OpenCode et Deepseek v4.1 Flash 1017"
@@ -6,6 +8,14 @@ data class ChangelogEntry(val version: String, val date: String, val items: List
 
 object Changelog {
     val entries = listOf(
+        ChangelogEntry(
+            version = "1.3",
+            date = "06/12/2026 01:51",
+            items = listOf(
+                "Licence AGPL-3.0-only : fichiers LICENSE, LICENSING.md et CONTRIBUTING.md.",
+                "En-têtes SPDX de copyright et de licence dans tous les fichiers source.",
+            ),
+        ),
         ChangelogEntry(
             version = "1.2",
             date = "22/11/2026",

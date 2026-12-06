@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 plugins {
     id("com.android.application") version "9.5.1" apply false
     id("org.jetbrains.kotlin.plugin.compose") version "2.2.10" apply false

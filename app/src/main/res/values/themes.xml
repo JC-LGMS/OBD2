@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com> -->
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
 <resources>
     <style name="Theme.OBD2" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">#10161C</item>
